@@ -71,7 +71,7 @@
 
                         <div class="block">
                             <h3 class="title is-6 has-text-primary">Training and professional membership</h3>
-                            <p>I am a member of the <a href="https://www.ezpps.si/clani/denis-kotnik" target="_blank" rel="noopener noreferrer">European Association of Psychoanalytic Approaches Slovenia (EZPPS)</a>. My professional profile is available through this link.</p>
+                            <p>I am a member of the <a href="https://www.ezpps.si/clani/denis-kotnik" target="_blank" rel="noopener noreferrer">European Association of Psychoanalytic Approaches Slovenia (EZPPS)</a>.</p>
                             <p class="mt-3">I am completing my education at the <a href="https://www.psihodinamska-psihoterapija.org/" target="_blank" rel="noopener noreferrer">Institute for Psychodynamic Psychotherapy in Ljubljana</a>, where, as part of a four-year program, I have acquired extensive theoretical knowledge in psychodynamic and body-oriented psychotherapy.</p>
                             <p class="mt-3">I am training toward certification with the <a href="https://ecpp.ngo/" target="_blank" rel="noopener noreferrer">European Confederation of Psychoanalytic and Psychodynamic Psychotherapies (ECPPP)</a> and the <a href="https://www.europsyche.org/" target="_blank" rel="noopener noreferrer">European Association for Psychotherapy (EAP)</a>. These qualifications have not yet been awarded.</p>
                         </div>
