@@ -131,13 +131,13 @@
                                 </a>
                             </figure>
                         </div>
-                        <div class="column is-1-desktop is-one-fifth-mobile">
+                        <!-- <div class="column is-1-desktop is-one-fifth-mobile">
                             <figure>
                                 <a href="https://www.skzp.si/" target="_blank" rel="noopener noreferrer">
                                     <img src="@/assets/images/skzp_logo.webp" alt="SKZP">
                                 </a>
                             </figure>
-                        </div>
+                        </div> -->
                         <div class="column is-2-desktop is-one-third-mobile">
                             <figure>
                                 <a href="https://www.europsyche.org/" target="_blank" rel="noopener noreferrer">
